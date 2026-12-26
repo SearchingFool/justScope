@@ -1,7 +1,7 @@
-# justScope – stažení / downloads
+# justScope – beta verze ke stažení / beta downloads
 
 **File:** README.md (SearchingFool/justScope)
-**Description:** Where testers and users download justScope and how to install it, in Czech and English.
+**Description:** Where testers and users download justScope beta versions and how to install it, in Czech and English.
 **Author:** Libor Ballaty <liborballaty@gmail.com>, with Claude Opus 5.5 (iphonescope lead-f11abb)
 **Created:** 2026-12-26
 **Last Updated:** 2026-12-26
@@ -9,6 +9,12 @@
 
 justScope je fotoaparát pro focení přes dalekohled, teleskop nebo mikroskop.
 justScope is a camera app for photographing through a spotting scope, telescope or microscope.
+
+**Toto jsou zkušební (beta) verze.** Mohou obsahovat chyby; nové verze vycházejí často a instalují se
+přes starou. Odkaz níže vždy stáhne tu nejnovější.
+
+**These are beta versions.** They may contain bugs; new versions come out often and install over the old
+one. The link below always downloads the newest.
 
 ---
 
